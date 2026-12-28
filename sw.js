@@ -1,7 +1,7 @@
 /* 英雄坛说 PWA service worker。
    页面（index）网络优先：有网永远拿最新版，不会卡在旧版本；断网才用缓存。
    带哈希的静态资源缓存优先 + 后台更新：打开快、离线能玩。 */
-const CACHE = "yingxiong-tanshuo-v2";
+const CACHE = "yingxiong-tanshuo-v3";
 
 self.addEventListener("install", (e) => {
   e.waitUntil(
